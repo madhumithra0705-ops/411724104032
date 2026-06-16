@@ -1,0 +1,82 @@
+/* Navbar - Mobile First */
+body{
+    text-align: center;
+}
+nav {
+    display: flex;
+    flex-direction: column;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 10px;
+    background-color: lightgray;
+    margin: 5px;
+    color: black;
+}
+
+/* Image */
+img {
+    width: 250px;
+    border-radius: 50px; /* Change to 20px if roll no is odd */
+}
+
+/* Video */
+video {
+    width: 50%;
+    padding: 10px;
+    background-color: blue; /* Change based on roll number */
+}
+
+/* Table */
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+}
+
+th {
+    background-color: lightgray;
+}
+
+/* Button */
+button {
+    background-color: blue; /* Same as video */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+button:active{
+    background-color: aqua;
+}
+
+/* Grid - Mobile First */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.box {
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+    nav {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
